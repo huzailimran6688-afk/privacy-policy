@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InvoiceQuick — Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy policy for InvoiceQuick, an offline invoicing app for Android. No account, no ads, no tracking."
+    />
+    <meta name="theme-color" content="#0E5A46" />
+    <style>
+      :root {
+        --brand: #0e5a46;
+        --brand-deep: #093f31;
+        --bg: #f6f4ee;
+        --surface: #fffdf8;
+        --surface-2: #f1efe7;
+        --line: #dcd8cb;
+        --ink: #14161a;
+        --muted: #4d5350;
+        --soft: #7d827c;
+        --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+        --font-ui: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-ui);
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 0 22px 96px;
+      }
+
+      header.top {
+        padding: 44px 0 0;
+      }
+
+      .mark {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        font-family: var(--font-display);
+        font-size: 1.24rem;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+
+      .mark svg {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+        flex-shrink: 0;
+      }
+
+      h1 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: clamp(2rem, 6vw, 2.6rem);
+        line-height: 1.06;
+        letter-spacing: -0.025em;
+        margin: 34px 0 0;
+      }
+
+      .kicker {
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--soft);
+        margin: 0;
+      }
+
+      .meta {
+        margin: 16px 0 0;
+        padding: 14px 16px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        font-size: 0.84rem;
+        color: var(--muted);
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+        gap: 6px 18px;
+      }
+
+      .meta b {
+        color: var(--ink);
+        font-weight: 650;
+      }
+
+      .callout {
+        margin: 30px 0 0;
+        padding: 20px 20px 18px;
+        background: var(--brand);
+        color: #fff;
+        border-radius: 14px;
+      }
+
+      .callout p {
+        margin: 0;
+        font-size: 0.94rem;
+        line-height: 1.6;
+      }
+
+      .callout p + p {
+        margin-top: 12px;
+        opacity: 0.86;
+      }
+
+      h2 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 1.34rem;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin: 46px 0 12px;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+      }
+
+      h3 {
+        font-size: 0.98rem;
+        font-weight: 700;
+        letter-spacing: -0.005em;
+        margin: 24px 0 8px;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+      }
+
+      p {
+        margin: 0 0 14px;
+      }
+
+      ul {
+        margin: 0 0 16px;
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      li::marker {
+        color: var(--brand);
+      }
+
+      strong {
+        color: var(--ink);
+        font-weight: 650;
+      }
+
+      a {
+        color: var(--brand);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      code {
+        font-family: ui-monospace, 'SF Mono', Consolas, monospace;
+        font-size: 0.86em;
+        background: var(--surface-2);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 1px 5px;
+        color: var(--ink);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0 22px;
+        font-size: 0.88rem;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 9px 12px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+        color: var(--muted);
+      }
+
+      th {
+        font-size: 0.68rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--soft);
+        border-bottom: 2px solid var(--line);
+      }
+
+      tbody tr:nth-child(even) {
+        background: color-mix(in srgb, var(--surface) 70%, transparent);
+      }
+
+      td:first-child {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      .yes {
+        color: var(--brand);
+        font-weight: 700;
+      }
+
+      footer {
+        margin-top: 56px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 0.8rem;
+        color: var(--soft);
+      }
+
+      .backtop {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 0.8rem;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d100f;
+          --surface: #161a18;
+          --surface-2: #1d2220;
+          --line: #2b322f;
+          --ink: #f2f3ee;
+          --muted: #b3b7b1;
+          --soft: #858a85;
+          --brand: #3aa383;
+        }
+
+        .callout {
+          background: #12604a;
+          color: #fff;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+        .callout {
+          background: #eee;
+          color: #000;
+        }
+        h2 {
+          page-break-after: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="mark">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="9" fill="#0E5A46" />
+            <path d="M12 8.5h11.6L29 14v17.5H12z" stroke="#fff" stroke-width="1.9" stroke-linejoin="round" />
+            <path d="M23.4 8.9V14h5.2" stroke="#fff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+            <path d="M16 19.2h9.4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".95" />
+            <path d="M16 23.1h5.6" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".6" />
+            <path d="M16.4 27.4l1.9 1.9 4.4-4.7" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          InvoiceQuick
+        </div>
+      </header>
+
+      <p class="kicker" style="margin-top: 40px">Privacy policy</p>
+      <h1>Your invoices stay on your device.</h1>
+
+      <div class="meta">
+        <div><b>App</b> InvoiceQuick</div>
+        <div><b>Package</b> <code>com.invoicequick.app</code></div>
+        <div><b>Developer</b> Huzail Imran</div>
+        <div><b>Contact</b> <a href="mailto:huzailimran6688@gmail.com">huzailimran6688@gmail.com</a></div>
+        <div><b>Effective</b> 6 December 2026</div>
+        <div><b>Last updated</b> 6 December 2026</div>
+      </div>
+
+      <div class="callout">
+        <p>
+          InvoiceQuick stores your invoices, clients and business details <strong style="color: #fff">on your phone</strong>.
+          There is no account, no sign-up and no server belonging to the developer. We cannot see your invoices.
+        </p>
+        <p>
+          The app contains <strong style="color: #fff">no advertising, no analytics, no trackers and no crash reporting</strong>.
+          The only time it uses the internet is when you ask it to use the optional AI feature with a key you supply yourself.
+        </p>
+      </div>
+
+      <h2 id="who">1. Who we are</h2>
+      <p>
+        InvoiceQuick is an independent app developed by Huzail Imran. The developer acts as the data controller for
+        the app, but the practical position is simpler: the app is designed so that the developer never receives your
+        data at all.
+      </p>
+      <p>For privacy questions, contact <a href="mailto:huzailimran6688@gmail.com">huzailimran6688@gmail.com</a>.</p>
+
+      <h2 id="stored">2. What the app stores, and where</h2>
+      <p>
+        Everything the app saves is written to the app's <strong>private storage on your own device</strong> (Android
+        app-private storage). It is not transmitted anywhere.
+      </p>
+
+      <h3>Business profile (you enter this)</h3>
+      <ul>
+        <li>Business name and optional tagline</li>
+        <li>Address, phone number, email address and website</li>
+        <li>Optional tax / VAT / GST registration number</li>
+        <li>Optional business logo that you upload</li>
+        <li>Currency, default tax rate and tax label</li>
+        <li>Invoice and estimate number prefixes</li>
+        <li>Default note and payment details</li>
+        <li>Your chosen invoice template design</li>
+      </ul>
+
+      <h3>Client records (you enter these)</h3>
+      <ul>
+        <li>Client name, email, phone and billing address</li>
+        <li>Optional client tax number</li>
+        <li>A private note about the client</li>
+      </ul>
+
+      <h3>Documents (invoices and estimates)</h3>
+      <ul>
+        <li>Invoice number, issue date and due date</li>
+        <li>Line items, quantities, rates and per-line tax</li>
+        <li>Discounts, deposit percentages and purchase-order references</li>
+        <li>Notes and payment details</li>
+        <li>Status and payment history: amounts, dates, method and reference</li>
+        <li>Recurring-invoice schedules</li>
+      </ul>
+
+      <p>
+        This data is created by you, for your own record-keeping. It may contain personal data about
+        <strong>your clients</strong>, and you are responsible for having a lawful basis to hold and process it, just
+        as you would be for any paper invoice file.
+      </p>
+      <p>
+        <strong>Where it lives:</strong> in the app's own storage area. Other apps cannot read it. Uninstalling
+        InvoiceQuick deletes it. You can also erase it at any time with <strong>Settings → Delete all data</strong>.
+      </p>
+
+      <h2 id="not-collected">3. What we do not collect</h2>
+      <ul>
+        <li><strong>No account or login.</strong> We never receive your name or email.</li>
+        <li><strong>No cloud sync or backup.</strong> Nothing is uploaded to the developer.</li>
+        <li><strong>No analytics or telemetry.</strong> No usage events, screens or sessions are reported.</li>
+        <li><strong>No advertising.</strong> No advertising SDK, and no advertising identifier (GAID) is read.</li>
+        <li><strong>No crash reporting.</strong> No stack traces leave your device.</li>
+        <li><strong>No location, contacts, microphone, camera or photo-library access.</strong></li>
+        <li><strong>No third-party trackers, pixels or social SDKs.</strong></li>
+      </ul>
+
+      <h2 id="permissions">4. Permissions the app requests</h2>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Used <strong>only</strong> for the optional AI feature in section 5. The app works fully offline without it.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        The app does <strong>not</strong> request access to your storage, location, contacts, camera or microphone. When
+        you choose a logo, Android's system file picker hands the app only the single image you selected.
+      </p>
+
+      <h2 id="ai">5. Optional AI features (bring your own key)</h2>
+      <p>
+        Settings includes an optional AI assistant that can draft line-item wording and payment reminders. It is
+        <strong>off by default</strong> and does nothing until you add your own API key.
+      </p>
+      <p>If — and only if — you add a key and tap an AI action:</p>
+      <ul>
+        <li>
+          The app sends your <strong>prompt text</strong> (a short description of the work, or the invoice details
+          needed for a reminder) and your <strong>API key</strong> directly from your device to the provider you chose.
+        </li>
+        <li>The request goes from your device to that provider. It is not routed through, or visible to, the developer.</li>
+        <li>
+          The provider is one of: <strong>Google Gemini</strong> (<code>generativelanguage.googleapis.com</code>),
+          <strong>Groq</strong> (<code>api.groq.com</code>), or <strong>OpenAI / a compatible endpoint</strong> that you
+          enter yourself.
+        </li>
+      </ul>
+      <p>
+        Your API key is stored <strong>only on your device</strong>. It is removed if you tap “Remove key”, uninstall the
+        app, or delete app data. Each provider processes that request under <strong>its own privacy policy and terms</strong>.
+      </p>
+      <p>
+        No AI request is ever made automatically or in the background. If you never add a key, the app makes
+        <strong>no network requests at all</strong>.
+      </p>
+
+      <h2 id="sharing">6. Sharing documents</h2>
+      <p>
+        When you tap <strong>Share PDF</strong>, the app generates the PDF <strong>on your device</strong> and hands it to
+        Android's system share sheet, or saves it where you choose. You pick the destination — email, messaging app,
+        cloud drive or local storage. The developer receives no copy.
+      </p>
+      <p>
+        The same applies to <strong>Export</strong>, <strong>Restore / Import</strong> and <strong>Template export</strong>:
+        files are written to or read from a location you choose, and nothing is uploaded.
+      </p>
+
+      <h2 id="backups">7. Device backups</h2>
+      <p>
+        If you have Google's Android backup service enabled, Android may include app data in your device backup, under
+        <strong>Google's</strong> terms and privacy policy. This is an operating-system feature, not something
+        InvoiceQuick controls or receives. You can disable it in your device settings.
+      </p>
+
+      <h2 id="deletion">8. Data retention and deletion</h2>
+      <p>There is nothing for us to retain, because we never receive your data. On your device, data stays until you delete it:</p>
+      <ul>
+        <li>Delete an individual invoice, estimate or client inside the app.</li>
+        <li><strong>Settings → Delete all data</strong> erases everything the app stores.</li>
+        <li>Uninstalling the app removes its private storage.</li>
+      </ul>
+      <p>Because there is no server-side copy, deletion is immediate and permanent. Keep an exported backup if you want a copy.</p>
+
+      <h2 id="security">9. Security</h2>
+      <p>
+        Your data is protected by Android's app sandbox, which prevents other applications from reading
+        InvoiceQuick's private storage. On modern Android, device storage is encrypted at rest and protected by your
+        screen lock.
+      </p>
+      <p>
+        Your business logo is downscaled and stored as image data inside the app's own storage. Your AI key, if you add
+        one, is stored in the same private storage. Keep a screen lock enabled and keep your device updated.
+      </p>
+      <p>
+        Because nothing is transmitted to the developer, there is no developer-side database that could be breached.
+      </p>
+
+      <h2 id="children">10. Children</h2>
+      <p>
+        InvoiceQuick is a business tool intended for adults. It is not directed at children and does not knowingly
+        collect information from anyone, of any age.
+      </p>
+
+      <h2 id="rights">11. Your rights</h2>
+      <p>
+        Privacy laws such as the GDPR and CCPA give you rights to access, correct, export and delete your personal
+        data. Because we hold none of your data, you exercise these rights directly:
+      </p>
+      <ul>
+        <li><strong>Access / portability</strong> — use <strong>Settings → Export</strong> for a JSON copy of everything the app stores.</li>
+        <li><strong>Rectification</strong> — edit any record in the app at any time.</li>
+        <li><strong>Erasure</strong> — delete individual records, or use <strong>Settings → Delete all data</strong>.</li>
+      </ul>
+      <p>
+        If you believe your data has reached us somehow, contact
+        <a href="mailto:huzailimran6688@gmail.com">huzailimran6688@gmail.com</a> and we will investigate.
+      </p>
+
+      <h2 id="transfers">12. International transfers</h2>
+      <p>
+        We do not transfer your data internationally, because we do not collect it. If you enable the AI feature, the
+        provider you selected may process your request in another country under its own policy.
+      </p>
+
+      <h2 id="third-parties">13. Third-party services</h2>
+      <p>InvoiceQuick bundles no third-party analytics or advertising services. The only external services involved are:</p>
+      <table>
+        <thead>
+          <tr><th>Service</th><th>When</th><th>Governed by</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Google Gemini</td><td>Only if you add a Gemini key and use an AI action</td><td>Google's privacy policy</td></tr>
+          <tr><td>Groq</td><td>Only if you add a Groq key and use an AI action</td><td>Groq's privacy policy</td></tr>
+          <tr><td>OpenAI / compatible</td><td>Only if you add such a key and use an AI action</td><td>That provider's policy</td></tr>
+          <tr><td>Google Play</td><td>App distribution; device backup if enabled</td><td>Google's privacy policy</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="changes">14. Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be published in this repository with a new “Last updated”
+        date, and material changes will be noted in the app's release notes. Continued use of the app after an update
+        means you accept the revised policy.
+      </p>
+
+      <h2 id="contact">15. Contact</h2>
+      <p>
+        <strong>Huzail Imran</strong><br />
+        Email: <a href="mailto:huzailimran6688@gmail.com">huzailimran6688@gmail.com</a>
+      </p>
+
+      <h2 id="summary">Summary</h2>
+      <table>
+        <thead>
+          <tr><th>Question</th><th>Answer</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Do you collect personal data?</td><td>No</td></tr>
+          <tr><td>Do you have a server?</td><td>No</td></tr>
+          <tr><td>Are there ads?</td><td>No</td></tr>
+          <tr><td>Is there analytics or tracking?</td><td>No</td></tr>
+          <tr><td>Does it work offline?</td><td class="yes">Yes, entirely</td></tr>
+          <tr><td>What needs internet?</td><td>Only the optional AI feature, if you add your own key</td></tr>
+          <tr><td>Can I delete my data?</td><td>Yes — in the app, or by uninstalling</td></tr>
+          <tr><td>Do you share data with third parties?</td><td>Only if you choose to use the AI feature</td></tr>
+        </tbody>
+      </table>
+
+      <footer>
+        InvoiceQuick · <code>com.invoicequick.app</code> · Policy last updated 6 December 2026
+        <br />
+        <a class="backtop" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+      </footer>
+    </div>
+  </body>
+</html>
